@@ -17,6 +17,8 @@ Enter the code for admin.py and models.py
 Execute Django admin and create details for 10 Orders
 
 # PROGRAM
+
+```
  from django.contrib import admin
 from .models import Car,CarAdmin
 
@@ -36,7 +38,7 @@ class CarAdmin(admin.ModelAdmin):
     list_display = ('na~~~models.py~~~me', 'model', 'year', 'price')
 # OUTPUT
 <img width="776" height="337" alt="image" src="https://github.com/user-attachments/assets/583cfe43-28a8-482c-aa27-1b986b20e85e" />
-
+```
 
 # RESULT
 Thus the program for creating a database using ORM hass been executed successfully
