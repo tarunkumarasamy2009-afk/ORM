@@ -36,9 +36,10 @@ class  Car(models.Model):
     price = models.DecimalField(max_digits=10, decimal_places=2)
 class CarAdmin(admin.ModelAdmin):
     list_display = ('na~~~models.py~~~me', 'model', 'year', 'price')
+```
 # OUTPUT
 <img width="776" height="337" alt="image" src="https://github.com/user-attachments/assets/583cfe43-28a8-482c-aa27-1b986b20e85e" />
-```
+
 
 # RESULT
 Thus the program for creating a database using ORM hass been executed successfully
